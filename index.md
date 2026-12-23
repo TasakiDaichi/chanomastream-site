@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 茶の間ストリーム
+alt_url: /en/
 ---
 
 # 茶の間ストリーム サポート

@@ -1,10 +1,10 @@
-<!doctype html>
-<html lang="{{ site.lang }}">
+{% assign lang = page.lang | default: site.lang %}{% if lang == "en" %}{% assign name = "Chanoma Stream" %}{% assign home = "/en/" %}{% else %}{% assign name = site.title %}{% assign home = "/" %}{% endif %}<!doctype html>
+<html lang="{{ lang }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{% if page.title == site.title %}{{ site.title }}{% else %}{{ page.title }}｜{{ site.title }}{% endif %}</title>
-<meta name="description" content="{{ site.description }}">
+<title>{% if page.title == name %}{{ name }}{% elsif lang == "en" %}{{ page.title }} | {{ name }}{% else %}{{ page.title }}｜{{ name }}{% endif %}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
 <style>
   :root { --bg: #F3E8CC; --surface: #FFFBF0; --fg: #1D1A1C; --muted: #655B50; --border: #DCCDA8; --accent: #A8321F; --head: #1D1A1C; }
   @media (prefers-color-scheme: dark) {
@@ -36,7 +36,7 @@
 <header>
   <div class="inner">
     <img src="{{ '/assets/icon.png' | relative_url }}" alt="">
-    <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <a href="{{ home | relative_url }}">{{ name }}</a>
   </div>
 </header>
 <main>
@@ -48,9 +48,15 @@
 </main>
 <footer>
   <div class="inner">
-    <a href="{{ '/' | relative_url }}">サポート</a>
+{% if lang == "en" %}    <a href="{{ '/en/' | relative_url }}">Support</a>
+    <a href="{{ '/en/privacy.html' | relative_url }}">Privacy Policy</a>
+    <a href="{{ page.alt_url | relative_url }}" lang="ja">日本語</a>
+    <span>Operator: {{ site.operator }} (Seru) / {{ site.email }}</span>
+{% else %}    <a href="{{ '/' | relative_url }}">サポート</a>
     <a href="{{ '/privacy.html' | relative_url }}">プライバシーポリシー</a>
+    <a href="{{ page.alt_url | relative_url }}" lang="en">English</a>
     <span>運営者：{{ site.operator }}（{{ site.email }}）</span>
+{% endif %}
   </div>
 </footer>
 </body>

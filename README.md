@@ -6,6 +6,8 @@ iPhone専用ゲーム「茶の間ストリーム」の公開ページ（サポ�
 |---|---|---|
 | サポート（トップ） | https://tasakidaichi.github.io/chanomastream-site/ | `index.md` |
 | プライバシーポリシー | https://tasakidaichi.github.io/chanomastream-site/privacy.html | `privacy.md` |
+| サポート（英語） | https://tasakidaichi.github.io/chanomastream-site/en/ | `en/index.md` |
+| プライバシーポリシー（英語） | https://tasakidaichi.github.io/chanomastream-site/en/privacy.html | `en/privacy.md` |
 
 ## 直し方
 
@@ -14,6 +16,7 @@ iPhone専用ゲーム「茶の間ストリーム」の公開ページ（サポ�
 - App Store Connect に上の URL を登録するので、`privacy.md` のファイル名は変えないでください。
 - ポリシーを変えたときは、ページの最後の「制定日」の下に改定日を書き足してください。
 - アプリに通信、広告、課金、ランキングなどを足すときは、公開する前に `privacy.md` を見直してください。
+- 日本語のページを変えたときは、`en/` の英語のページも同じ内容に直してください。
 
 ## ファイル
 
@@ -23,5 +26,6 @@ chanomastream-site/
 ├─ _layouts/default.html  すべてのページの見た目
 ├─ index.md              サポート（トップ）
 ├─ privacy.md            プライバシーポリシー
+├─ en/                   英語のページ（index.md・privacy.md）
 └─ assets/icon.png       ヘッダーのアイコン
 ```

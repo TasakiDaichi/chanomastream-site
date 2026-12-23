@@ -1,6 +1,7 @@
 ---
 layout: default
 title: プライバシーポリシー
+alt_url: /en/privacy.html
 ---
 
 # プライバシーポリシー
