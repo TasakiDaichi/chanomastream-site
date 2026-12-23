@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% if page.title == site.title %}{{ site.title }}{% else %}{{ page.title }}｜{{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ site.description }}">
+<style>
+  :root { --bg: #F3E8CC; --surface: #FFFBF0; --fg: #1D1A1C; --muted: #655B50; --border: #DCCDA8; --accent: #A8321F; --head: #1D1A1C; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #171315; --surface: #231D1F; --fg: #F3E8CC; --muted: #B8AB95; --border: #43383A; --accent: #F0917C; --head: #0E0B0C; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif; line-height: 1.85; }
+  a { color: var(--accent); }
+  header { background: var(--head); color: #FFFFFF; }
+  .inner { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+  header .inner { display: flex; align-items: center; gap: 14px; padding-top: 18px; padding-bottom: 18px; }
+  header img { width: 52px; height: 52px; border-radius: 12px; }
+  header a { color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 18px; }
+  main .inner { padding-top: 28px; padding-bottom: 56px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 4px 22px 20px; }
+  h1 { font-size: 26px; line-height: 1.4; margin: 20px 0 16px; }
+  h2 { font-size: 18px; line-height: 1.5; margin: 28px 0 8px; }
+  h3 { font-size: 16px; line-height: 1.5; margin: 20px 0 4px; }
+  p { margin: 0 0 10px; }
+  .date { color: var(--muted); font-size: 14px; text-align: right; margin-top: 24px; }
+  .links { display: grid; gap: 12px; margin: 20px 0; }
+  .links a { display: block; background: var(--bg); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; font-weight: 700; text-decoration: none; }
+  footer { border-top: 1px solid var(--border); }
+  footer .inner { padding-top: 16px; padding-bottom: 24px; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; }
+  footer span { color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <img src="{{ '/assets/icon.png' | relative_url }}" alt="">
+    <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  </div>
+</header>
+<main>
+  <div class="inner">
+    <div class="card">
+{{ content }}
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="inner">
+    <a href="{{ '/' | relative_url }}">サポート</a>
+    <a href="{{ '/privacy.html' | relative_url }}">プライバシーポリシー</a>
+    <span>運営者：{{ site.operator }}（{{ site.email }}）</span>
+  </div>
+</footer>
+</body>
+</html>

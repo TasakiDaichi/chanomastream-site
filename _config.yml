@@ -1,0 +1,14 @@
+# GitHub Pages（Jekyll）の設定。Markdown のページを、_layouts/default.html の見た目で HTML にして公開する
+title: 茶の間ストリーム
+description: 茶碗を指で回して抹茶を打ち上げる、iPhone専用の和風アクションゲーム「茶の間ストリーム」のサポートページ
+lang: ja
+url: https://tasakidaichi.github.io
+baseurl: /chanomastream-site
+markdown: kramdown
+
+# 運営者の情報（ページの下に表示する）
+operator: せる
+email: cellsbusiness4696@gmail.com
+
+exclude:
+  - README.md
